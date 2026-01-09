@@ -1,3 +1,6 @@
 Andrés Angel Martínez Rojasm
 carrera:IRD
 Edad: 18
+Hobies:escuchar musica
+Color favorito:verde
+Comida: tacos
